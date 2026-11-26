@@ -1,0 +1,13 @@
+# OPTIONAL baseline. Review before applying; not loaded automatically.
+table inet ozarkshield_filter {
+ chain input {
+  type filter hook input priority 0; policy drop;
+  iifname "lo" accept
+  ct state established,related accept
+  ip protocol icmp accept
+  ip6 nexthdr ipv6-icmp accept
+  # Add explicit management allow-rules before enabling.
+ }
+ chain forward { type filter hook forward priority 0; policy drop; }
+ chain output { type filter hook output priority 0; policy accept; }
+}

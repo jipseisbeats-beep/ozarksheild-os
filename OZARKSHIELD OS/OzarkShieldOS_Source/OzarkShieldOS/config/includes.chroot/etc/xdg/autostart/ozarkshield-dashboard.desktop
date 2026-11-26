@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=OzarkShield Dashboard
+Comment=Open the local monitoring dashboard
+Exec=firefox-esr --new-window http://127.0.0.1:8080
+Terminal=false

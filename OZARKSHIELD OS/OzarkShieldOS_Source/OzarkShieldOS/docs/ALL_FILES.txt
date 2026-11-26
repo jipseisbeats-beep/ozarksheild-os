@@ -1,0 +1,16 @@
+.gitignore
+LICENSE
+README.md
+config/includes.chroot/etc/nftables.d/ozarkshield-baseline.nft
+config/includes.chroot/etc/ozarkshield/config.json
+config/includes.chroot/etc/systemd/system/multi-user.target.wants/ozarkshield.service
+config/includes.chroot/etc/systemd/system/ozarkshield.service
+config/includes.chroot/etc/xdg/autostart/ozarkshield-dashboard.desktop
+config/includes.chroot/opt/ozarkshield/app.py
+config/package-lists/ozarkshield.list.chroot
+docs/ARCHITECTURE.md
+docs/BUILD_NOTES.md
+docs/FILE_TREE.txt
+scripts/build_iso.sh
+scripts/check_build_host.sh
+scripts/test_app.sh

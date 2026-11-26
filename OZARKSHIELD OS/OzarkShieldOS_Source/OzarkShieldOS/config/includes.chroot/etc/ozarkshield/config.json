@@ -1,0 +1,8 @@
+{
+  "app_name": "OzarkShield",
+  "bind_host": "127.0.0.1",
+  "port": 8080,
+  "event_file": "/var/lib/ozarkshield/events.jsonl",
+  "suricata_eve": "/var/log/suricata/eve.json",
+  "max_events": 200
+}

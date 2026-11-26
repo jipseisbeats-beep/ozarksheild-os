@@ -1,0 +1,19 @@
+OzarkShieldOS/
+├── README.md
+├── LICENSE
+├── docs/
+│   ├── ARCHITECTURE.md
+│   └── FILE_TREE.txt
+├── scripts/
+│   ├── build_iso.sh
+│   ├── check_build_host.sh
+│   └── test_app.sh
+└── config/
+    ├── package-lists/ozarkshield.list.chroot
+    └── includes.chroot/
+        ├── etc/ozarkshield/config.json
+        ├── etc/systemd/system/ozarkshield.service
+        ├── etc/systemd/system/multi-user.target.wants/ozarkshield.service
+        ├── etc/xdg/autostart/ozarkshield-dashboard.desktop
+        ├── etc/nftables.d/ozarkshield-baseline.nft
+        └── opt/ozarkshield/app.py
